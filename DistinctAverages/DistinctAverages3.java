@@ -2,7 +2,7 @@ import java.util.Arrays;
 import java.util.HashSet;
 public class DistinctAverages3 {
     public static void main(String[] args) {
-        int[] nums = {10,2,2,0,4,0};
+        int[] nums = {1,100,2,3,4,99};
         System.out.printf("\nDistinct Averages: %d\n", distinctAverages(nums));
     }
     public static int distinctAverages(int[] nums) {
